@@ -1,0 +1,3 @@
+---> git init
+---> git status (optional)
+---> git add -A / git add . / git add index.html style.css
